@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Viviana Yuri Nakakuki | Arquitetura</title>
+
+    <style>
+
+        /* =========================
+           CONFIGURAÇÕES GERAIS
+        ========================== */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            color: #333;
+            background-color: #f8f7f4;
+            line-height: 1.6;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+
+        /* =========================
+           CABEÇALHO
+        ========================== */
+
+        header {
+            background-color: #ffffff;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+        }
+
+        .logo {
+            font-size: 22px;
+            font-weight: bold;
+            color: #4b5149;
+        }
+
+        .logo span {
+            font-weight: normal;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+
+        nav a {
+            color: #444;
+            font-size: 15px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #8a7358;
+        }
+
+
+        /* =========================
+           SEÇÃO PRINCIPAL
+        ========================== */
+
+        .hero {
+            min-height: 90vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+
+            background:
+                linear-gradient(rgba(50,50,45,0.45), rgba(50,50,45,0.45)),
+                url("https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1800&q=80");
+
+            background-size: cover;
+            background-position: center;
+            color: white;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            padding: 30px;
+        }
+
+        .hero h1 {
+            font-size: 56px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 21px;
+            margin-bottom: 30px;
+        }
+
+        .botao {
+            display: inline-block;
+            background-color: #8a7358;
+            color: white;
+            padding: 14px 30px;
+            border-radius: 3px;
+            transition: 0.3s;
+        }
+
+        .botao:hover {
+            background-color: #6f5c46;
+            transform: translateY(-2px);
+        }
+
+
+        /* =========================
+           SEÇÕES
+        ========================== */
+
+        section {
+            padding: 80px 8%;
+        }
+
+        .titulo {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .titulo h2 {
+            font-size: 36px;
+            color: #4b5149;
+            margin-bottom: 10px;
+        }
+
+        .titulo p {
+            color: #777;
+        }
+
+
+        /* =========================
+           SOBRE
+        ========================== */
+
+        .sobre {
+            display: flex;
+            align-items: center;
+            gap: 60px;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .sobre-imagem {
+            flex: 1;
+        }
+
+        .sobre-imagem img {
+            width: 100%;
+            border-radius: 5px;
+        }
+
+        .sobre-texto {
+            flex: 1;
+        }
+
+        .sobre-texto h2 {
+            font-size: 36px;
+            color: #4b5149;
+            margin-bottom: 20px;
+        }
+
+
+        /* =========================
+           SERVIÇOS
+        ========================== */
+
+        .servicos {
+            background-color: #eeece6;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .card {
+            background-color: white;
+            padding: 35px;
+            text-align: center;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.10);
+        }
+
+        .card .icone {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+
+        .card h3 {
+            color: #4b5149;
+            margin-bottom: 15px;
+        }
+
+        .card p {
+            color: #666;
+        }
+
+
+        /* =========================
+           PROJETOS
+        ========================== */
+
+        .projetos {
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .galeria {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .galeria img {
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        .galeria img:hover {
+            transform: scale(1.03);
+        }
+
+
+        /* =========================
+           CONTATO
+        ========================== */
+
+        .contato {
+            background-color: #4b5149;
+            color: white;
+            text-align: center;
+        }
+
+        .contato h2 {
+            font-size: 36px;
+            margin-bottom: 20px;
+        }
+
+        .contato p {
+            margin-bottom: 10px;
+        }
+
+        .contato .botao {
+            margin-top: 25px;
+        }
+
+
+        /* =========================
+           RODAPÉ
+        ========================== */
+
+        footer {
+            background-color: #333832;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            font-size: 14px;
+        }
+
+
+        /* =========================
+           RESPONSIVIDADE
+        ========================== */
+
+        @media (max-width: 768px) {
+
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav ul {
+                gap: 15px;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .hero h1 {
+                font-size: 38px;
+            }
+
+            .hero p {
+                font-size: 18px;
+            }
+
+            .sobre {
+                flex-direction: column;
+            }
+
+            .cards {
+                grid-template-columns: 1fr;
+            }
+
+            .galeria {
+                grid-template-columns: 1fr;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!-- =========================
+         MENU
+    ========================== -->
+
+    <header>
+
+        <div class="logo">
+            Viviana Yuri <span>Arquitetura</span>
+        </div>
+
+        <nav>
+
+            <ul>
+
+                <li><a href="#inicio">Início</a></li>
+
+                <li><a href="#sobre">Sobre</a></li>
+
+                <li><a href="#servicos">Serviços</a></li>
+
+                <li><a href="#projetos">Projetos</a></li>
+
+                <li><a href="#contato">Contato</a></li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+
+    <!-- =========================
+         INÍCIO
+    ========================== -->
+
+    <section class="hero" id="inicio">
+
+        <div class="hero-content">
+
+            <h1>Arquitetura que transforma espaços</h1>
+
+            <p>
+                Projetos personalizados que unem estética,
+                funcionalidade e personalidade.
+            </p>
+
+            <a href="#contato" class="botao">
+                Solicite um orçamento
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         SOBRE
+    ========================== -->
+
+    <section id="sobre">
+
+        <div class="sobre">
+
+            <div class="sobre-imagem">
+
+                <img
+                    src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=900&q=80"
+                    alt="Projeto de arquitetura">
+
+            </div>
+
+
+            <div class="sobre-texto">
+
+                <h2>Sobre Viviana</h2>
+
+                <p>
+                    Viviana Yuri é arquiteta experiente formada e Arquitetura e também 
+                    em Desenho Industrial, já trabalhou em grandes construtoras e agora se dedica
+                a personalizar sonhos em espaços funcionais e estéticos.
+                <p> </p>
+                <br>
+            
+                    Cada projeto é desenvolvido de forma
+                    personalizada, considerando as necessidades,
+                    preferências e estilo de vida de cada cliente.
+                </p>
+
+                <br>
+
+                <p>
+                    O objetivo é transformar ideias em ambientes
+                    únicos, acolhedores e funcionais.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         SERVIÇOS
+    ========================== -->
+
+    <section class="servicos" id="servicos">
+
+        <div class="titulo">
+
+            <h2>Serviços</h2>
+
+            <p>
+                Soluções completas para transformar seu espaço.
+            </p>
+
+        </div>
+
+
+        <div class="cards">
+
+
+            <div class="card">
+
+                <div class="icone">🏠</div>
+
+                <h3>Projetos Residenciais</h3>
+
+                <p>
+                    Desenvolvimento de projetos para casas,
+                    apartamentos e espaços residenciais.
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <div class="icone">🏢</div>
+
+                <h3>Projetos Comerciais</h3>
+
+                <p>
+                    Ambientes comerciais pensados para unir
+                    identidade, funcionalidade e experiência.
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <div class="icone">📐</div>
+
+                <h3>Reformas e Interiores</h3>
+
+                <p>
+                    Transformação de ambientes existentes
+                    através de soluções de arquitetura e interiores.
+                </p>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         PROJETOS
+    ========================== -->
+
+    <section id="projetos">
+
+        <div class="titulo">
+
+            <h2>Projetos</h2>
+
+            <p>
+                Alguns exemplos de projetos e ambientes.
+            </p>
+
+        </div>
+
+
+        <div class="projetos">
+
+            <div class="galeria">
+
+                <img
+                    src="imagens/WP_20160721_018.jpg"
+                    alt="Projeto de sala">
+
+                <img
+                    src="imagens/unik.jpg"
+                    alt="Projeto Apartamento Unik">
+
+                <img
+                    src="imagens/unik1.jpg"
+                    alt="Projeto residencial">
+
+                <img
+                    src="imagens/unik2.jpg"
+                    alt="Projeto residencial">
+
+                <img
+                    src="imagens/movelsala.jpg"
+                    alt="Projeto de interiores">
+
+                <img
+                    src="imagens/armario1.jpg"
+                    alt="Projeto de quartos">
+
+                <img
+                    src="imagens/cozinha.jpg"
+                    alt="Projeto de cozinha">
+
+                <img
+                    src="imagens/HIt.jpg"
+                    alt="Projeto de quartos">
+
+                <img
+                    src="imagens/hit1.jpg"
+                    alt="Projeto de quartos">
+
+                <img
+                    src="imagens/hit2.jpg"
+                    alt="Projeto de quartos">
+                <img
+                    src="imagens/movelcozinha.jpg"
+                    alt="Projeto de cozinha">
+                    
+                <img
+                    src="imagens/quartodavi.jpg"
+                    alt="Projeto de quarto infantil">
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         CONTATO
+    ========================== -->
+
+    <section class="contato" id="contato">
+
+        <h2>Vamos conversar sobre seu projeto?</h2>
+
+        <p>
+            Entre em contato para conhecer as possibilidades
+            para o seu espaço.
+        </p>
+
+        <p>
+            📧 viviana_yuri@yahoo.com
+        </p>
+
+        <p>
+            📱 (11) 99333-7525
+        </p>
+
+        <a
+            href="https://wa.me/5511993337525"
+
+            class="botao"
+            target="_blank">
+
+            Fale pelo WhatsApp
+
+        </a>
+
+    </section>
+
+
+    <!-- =========================
+         RODAPÉ
+    ========================== -->
+
+    <footer>
+
+        <p>
+            © 2026 Viviana Yuri Nakakuki - Arquitetura
+        </p>
+
+        <p>
+            Todos os direitos reservados.
+        </p>
+
+    </footer>
+
+
+</body>
+
+</html>
