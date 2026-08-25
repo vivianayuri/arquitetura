@@ -1,0 +1,308 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #333;
+    background-color: #f8f7f4;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* CABEÇALHO */
+header {
+    background-color: #ffffff;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: #4b5149;
+}
+
+.logo span {
+    font-weight: normal;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+nav a {
+    color: #444;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #8a7358;
+}
+
+/* HERO / PRINCIPAL */
+.hero {
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background-color: #4b5149; /* Cor cinza para o fundo */
+    color: white;
+}
+
+.hero-content {
+    max-width: 800px;
+    padding: 30px;
+}
+
+.hero h1 {
+    font-size: 56px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 21px;
+    margin-bottom: 30px;
+}
+
+.botao {
+    display: inline-block;
+    background-color: #8a7358;
+    color: white;
+    padding: 14px 30px;
+    border-radius: 3px;
+    transition: 0.3s;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.botao:hover {
+    background-color: #6f5c46;
+    transform: translateY(-2px);
+}
+
+/* SEÇÕES */
+section {
+    padding: 80px 8%;
+}
+
+.titulo {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.titulo h2 {
+    font-size: 36px;
+    color: #4b5149;
+    margin-bottom: 10px;
+}
+
+.titulo p {
+    color: #777;
+}
+
+/* SOBRE */
+.sobre {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.sobre-imagem {
+    flex: 1;
+}
+
+.sobre-imagem img {
+    width: 100%;
+    border-radius: 5px;
+}
+
+.sobre-texto {
+    flex: 1;
+}
+
+.sobre-texto h2 {
+    font-size: 36px;
+    color: #4b5149;
+    margin-bottom: 20px;
+}
+
+/* SERVIÇOS */
+.servicos {
+    background-color: #eeece6;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.card {
+    background-color: white;
+    padding: 35px;
+    text-align: center;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.10);
+}
+
+.card .icone {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    color: #4b5149;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #666;
+}
+
+/* PROJETOS */
+.projetos {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.galeria img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.galeria img:hover {
+    transform: scale(1.03);
+}
+
+/* CONTATO COM FLEXBOX */
+.contato {
+    background-color: #4b5149;
+    color: white;
+}
+
+.contato-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 50px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.contato-info {
+    flex: 1;
+}
+
+.contato-info h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.contato-info p {
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+
+.contato-formulario {
+    flex: 1;
+    background-color: #ffffff;
+    padding: 35px;
+    border-radius: 8px;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.campo-grupo {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    text-align: left;
+}
+
+.campo-grupo label {
+    font-weight: bold;
+    color: #4b5149;
+    font-size: 14px;
+}
+
+.campo-grupo input,
+.campo-grupo textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 15px;
+}
+
+/* RODAPÉ */
+footer {
+    background-color: #333832;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    font-size: 14px;
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .sobre, .contato-wrapper {
+        flex-direction: column;
+    }
+
+    .cards, .galeria {
+        grid-template-columns: 1fr;
+    }
+}
